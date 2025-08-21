@@ -1,0 +1,29 @@
+div{
+    height: 500px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction:row;    /*main axis*/
+    justify-content:space-around; /*align on the main axis*/
+    /*align-items:baseline; /*align on the cross axis*/
+    /*align-content: flex-start;*/
+    /*flex-wrap: wrap;*/
+    /*column-gap: 20px;
+    row-gap: 0px;*/
+    /*gap: 20px 30px;*/
+}
+p{
+    border: 2px solid rgb(30, 0, 255);
+height: 60px;
+width: 60px;
+background-color: rgb(146, 218, 238);
+
+}
+.para2{
+    /*flex-grow: 1;*/
+    /*flex-shrink: 5;*/
+    /*font-size: xx-large;*/
+    /*flex:flex-grow[max] flex-shring[min] flex-basis[ideal-size];*/
+    /*flex:1 4 100%;*/
+    /*align-self: auto;*/
+    order:1;
+}
